@@ -2,7 +2,7 @@
 
 ## 1. Project Overview
 
-This project builds a complete, beginner-friendly supervised binary classification system to predict employee attrition (`Attrition = Yes` vs. `Attrition = No`) using historical HR data. It compares four tree-based ensemble algorithms—with **Gradient Boosting (`GradientBoostingClassifier`)** as the primary model and **Random Forest**, **AdaBoost**, and **XGBoost** as benchmark models—using leak-free preprocessing, imbalance-aware training, cross-validated hyperparameter tuning, and balanced evaluation metrics.
+This project builds a complete, beginner-friendly supervised binary classification system to predict employee attrition (`Attrition = Yes` vs. `Attrition = No`) using historical HR data. It compares four tree-based ensemble algorithms—with **Gradient Boosting (`GradientBoostingClassifier`)** as the primary model and **Random Forest**, **AdaBoost**, and **XGBoost** as benchmark models—using leak-free preprocessing , imbalance-aware training, cross-validated hyperparameter tuning, and balanced evaluation metrics.
 
 > **Responsible AI Note:** Predictions are intended strictly as **decision-support signals** for proactive, supportive HR retention planning—never as definitive judgments about individual employees. Protected or sensitive attributes must not be used as a basis for discriminatory employment decisions.
 
